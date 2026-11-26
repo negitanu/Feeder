@@ -1,0 +1,3 @@
+# iPhoneのホーム画面アイコン
+
+FeederをiPhoneのSafariからホーム画面に追加するとき、既存のFeederマークをアイコンとして表示する。
